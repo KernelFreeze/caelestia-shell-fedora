@@ -1,7 +1,7 @@
 %global base_version 2.5.0
-%global commit 77a7e1e7acd35581dd278cd97de25f1e889c0a7c
+%global commit d88fc0a1e40e4387c951caabc9b3c21c17fe116a
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global snapdate 20261128
+%global snapdate 20261129
 # Must match the m3shapes pin in the upstream flake.lock. Since v2.4.0 upstream
 # no longer builds m3shapes itself (it is an external runtime dependency), so it
 # is vendored as a source and built/installed alongside the shell here.

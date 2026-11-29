@@ -1,7 +1,7 @@
 %global base_version 1.1.3
-%global commit ea4cc5e28d54ee3c1a10ff0cf309d5e36c2a641f
+%global commit 55aaed2e5134bda753be3b52e4d448aac391b86b
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global snapdate 20261128
+%global snapdate 20261129
 %global python_snapshot_version %{base_version}.post%{snapdate}+git%{shortcommit}
 
 Name:           caelestia-cli-git
