@@ -1,5 +1,5 @@
 %global _sass_version 3.4.0
-%global _buf_version 1.75.0
+%global _buf_version 1.76.0
 
 Name:           dart-sass
 Version:        1.108.2
