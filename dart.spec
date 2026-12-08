@@ -1,5 +1,5 @@
 Name:           dart
-Version:        3.14.2
+Version:        3.14.3
 Release:        %autorelease
 Summary:        An approachable, portable, and productive language for high-quality apps on any platform
 
