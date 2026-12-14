@@ -1,4 +1,4 @@
-%global base_version 1.1.3
+%global base_version 1.1.4
 %global commit 0a835419036758daa3600c50a52f38f2a4136e80
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 %global snapdate 20261212
