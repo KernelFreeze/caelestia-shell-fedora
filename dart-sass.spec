@@ -2,7 +2,7 @@
 %global _buf_version 1.76.0
 
 Name:           dart-sass
-Version:        2.2.0
+Version:        2.3.0
 Release:        %autorelease
 Summary:        Sass makes CSS fun again
 
